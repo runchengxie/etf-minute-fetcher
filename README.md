@@ -6,7 +6,7 @@
 
 ## 快速开始
 
-项目需要 Python 3.11+ 和 [uv](https://docs.astral.sh/uv/)。
+项目需要 Python 3.11.5+ 和 [uv](https://docs.astral.sh/uv/)。
 
 ```bash
 # 安装依赖

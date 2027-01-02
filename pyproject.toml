@@ -3,11 +3,11 @@ name = "etf-minute-fetcher"
 version = "0.2.0"
 description = "抓取沪深 ETF 分钟行情，并按 ETF 和交易日分区保存为 Parquet。"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 dependencies = [
     "akshare>=1.18.94,<2",
     "pandas>=2.0",
-    "pyarrow>=15.0",
+    "pyarrow>=26.0.1",
 ]
 
 [project.optional-dependencies]

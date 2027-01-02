@@ -18,7 +18,7 @@ uv run etf-min-check --symbol 512880.SH --period 1
 python --version
 ```
 
-项目需要 Python 3.11 或更高版本。
+项目需要 Python 3.11.5 或更高版本。
 
 重新同步运行依赖：
 
